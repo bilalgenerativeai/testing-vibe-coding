@@ -24,3 +24,10 @@ todo-application/
 ## Run Locally
 
 Open `index.html` in a browser, or serve the folder with a local static server.
+
+## Publish with GitHub Pages
+
+In the repository, open **Settings → Pages** and set the build and deployment
+source to **GitHub Actions**. Push the `main` branch to run the deployment
+workflow. Once it completes, the site will be available at
+https://bilalgenerativeai.github.io/testing-vibe-coding/.
